@@ -1,0 +1,7 @@
+Description
+
+As an admin i want to update my profile so that i can correct my information .
+
+ 
+
+Acceptance Criteria:- Updated info shown successfully

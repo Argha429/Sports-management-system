@@ -1,0 +1,7 @@
+Description
+
+As an admin i want to remove teams so that invalid teams are removed.
+
+ 
+
+Acceptance Criteria:-Confirmation popup shown

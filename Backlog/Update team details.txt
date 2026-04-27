@@ -1,0 +1,7 @@
+Description
+
+As an admin i want to update team details so that information stays correct.
+
+ 
+
+Acceptance Criteria:-Updated team list displayed

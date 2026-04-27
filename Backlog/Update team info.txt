@@ -1,0 +1,5 @@
+Description
+
+As a coach i want to update team info so that team stays updated.
+
+Acceptance Criteria:- updated team details shown.

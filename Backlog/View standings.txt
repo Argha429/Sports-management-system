@@ -1,0 +1,7 @@
+Description
+
+As an admin i want to view standings so that rankings are visible.
+
+ 
+
+Acceptance Criteria:-Auto-updated leaderboard

@@ -1,0 +1,5 @@
+As a plyaer i want to view match result so that i know outcomes.
+
+
+
+Acceptance Criteria:- Result displayed.

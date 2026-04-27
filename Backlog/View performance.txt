@@ -1,0 +1,5 @@
+As a player i want to view performance so that i track my progress.
+
+
+
+Acceptance Criteria:- stats dashboard visible.

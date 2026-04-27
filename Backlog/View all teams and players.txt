@@ -1,0 +1,7 @@
+Description
+
+As an admin i want to view all teams and players so that i can monitor the system.
+
+ 
+
+Acceptance Criteria:-Table view with all data

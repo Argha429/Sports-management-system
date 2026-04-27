@@ -1,0 +1,5 @@
+As an aduience i want to view tounaments so that i stay updated.
+
+
+
+Acceptance Criteria:- Tournament list display.

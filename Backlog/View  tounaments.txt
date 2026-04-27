@@ -1,0 +1,5 @@
+As a player i want to view tournaments so that i can join events.
+
+
+
+Acceptance Criteria:- Tournament list visible.

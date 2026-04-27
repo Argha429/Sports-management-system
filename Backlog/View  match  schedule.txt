@@ -1,0 +1,5 @@
+As a player i want to view match schedule so that i can prepare.
+
+
+
+Acceptance Criteria:- Schedule shown.

@@ -1,0 +1,7 @@
+Description
+
+As a coach i want to record player schedule so that i can prepare team.
+
+ 
+
+Acceptance Criteria:- stats saved successfully.

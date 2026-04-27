@@ -1,0 +1,5 @@
+As an admin i want to create tournaments so that events can be organized.
+
+
+
+Acceptance Criteria:-Tournament created successfully

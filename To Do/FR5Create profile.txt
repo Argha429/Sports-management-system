@@ -1,0 +1,5 @@
+As a player i want to create profile so that i can join system.
+
+
+
+Acceptance Criteria:-OTP and email confirmation.

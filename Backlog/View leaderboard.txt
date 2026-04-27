@@ -1,0 +1,5 @@
+As an aduience i wnat to view leaderboard so that i see top players.
+
+
+
+Acceptance Criteria:- Ranking displayed.

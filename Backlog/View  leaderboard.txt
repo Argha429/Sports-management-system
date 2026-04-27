@@ -1,0 +1,5 @@
+As a player i want to view leaderboard so that i know my ranking.
+
+
+
+Acceptance Criteria:- ranking list shown.

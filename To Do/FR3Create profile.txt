@@ -1,0 +1,7 @@
+As a coach i want to create a profile so that i can join system.
+
+
+
+Acceptance Criteria:- OTP verification + email
+
+confirmation.

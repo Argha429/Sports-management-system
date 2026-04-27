@@ -1,0 +1,3 @@
+As a player i want to view profile so that i can see my info.
+
+Acceptance Criteria:- profile details displayed.

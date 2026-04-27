@@ -1,0 +1,7 @@
+Description
+
+As a coach i want to view the match schedule so that i can prepare the team.
+
+ 
+
+Acceptance Criteria:- schedule visible.

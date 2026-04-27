@@ -1,0 +1,5 @@
+As an admin i want to register temas in tournament so that teams can compete.
+
+
+
+Acceptance Criteria:-Teams added to tournament

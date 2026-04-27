@@ -1,0 +1,7 @@
+Description
+
+As a coach i want to assign players to team so that team complete.
+
+ 
+
+Acceptance Criteria:- Players added successfully.

@@ -1,0 +1,5 @@
+As an audience I want to create profile so that i can access the system.
+
+
+
+Acceptance Criteria:- OTP and email confirmation.

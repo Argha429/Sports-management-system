@@ -1,0 +1,5 @@
+As a coach i want to register team so that team can participate.
+
+
+
+Acceptance Criteria:- Registration confirmation.

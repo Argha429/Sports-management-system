@@ -1,0 +1,7 @@
+Description
+
+As an admin i want to update tournament info so that info stays accurate.
+
+ 
+
+Acceptance Criteria:-Updated data displayed

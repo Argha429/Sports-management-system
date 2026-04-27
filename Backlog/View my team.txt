@@ -1,0 +1,7 @@
+Description
+
+As a player i want to view my team so that i know my team.
+
+ 
+
+Acceptance Criteria:-team details shown.

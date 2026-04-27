@@ -1,0 +1,5 @@
+As a aduience i want to view match result  so that i know result.
+
+
+
+Acceptance Criteria:- result shown.

@@ -1,0 +1,7 @@
+Description
+
+As a coach i want to manage team members so that I can organize players.
+
+ 
+
+Acceptance Criteria:- Player list editable.

@@ -1,0 +1,5 @@
+As an aduience i want ot view profile so that i see my info.
+
+
+
+Acceptance Criteria:- profile page shown.

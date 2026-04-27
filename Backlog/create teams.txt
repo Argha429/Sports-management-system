@@ -1,0 +1,7 @@
+Description
+
+As an admin i want to create a teams so that teams can participate.
+
+ 
+
+Acceptance Criteria:- Team added with success message

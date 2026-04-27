@@ -1,0 +1,5 @@
+As an admin, I want to create a new admin profile so that I can access the system.
+
+
+
+Acceptance Criteria:- OTP sent to mobile & confirmation email.
